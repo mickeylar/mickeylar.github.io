@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>劉 警陽｜Portfolio 2026 — Tokyo</title>
+  <meta name="description" content="劉 警陽（Liu Jingyang）— 東京のクリエイティブプランナー。企画・コピー・生成AI制作。" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mickeylar.github.io/" />
+  <meta property="og:title" content="劉 警陽｜Portfolio 2026 — Tokyo" />
+  <meta property="og:description" content="劉 警陽（Liu Jingyang）— 東京のクリエイティブプランナー。企画・コピー・生成AI制作。" />
+  <meta property="og:image" content="https://mickeylar.github.io/assets/hero/cover-beach.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;800&family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;500;600&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-mode="work">
+  <!-- Minimal Fixed Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand-mark" id="brandMark">LIU JINGYANG</a>
+
+      <!-- Dual Mode Switch: WORK (Minimalist Ma) / PERSONAL (FUDGE Collage) -->
+      <div class="mode-switch" role="group" aria-label="View Mode">
+        <button type="button" class="mode-btn is-active" data-mode="work">
+          <span class="mode-dot mode-dot--work"></span>
+          <span id="navWorkMode">WORK</span>
+        </button>
+        <span class="divider">/</span>
+        <button type="button" class="mode-btn" data-mode="personal">
+          <span class="mode-dot mode-dot--personal"></span>
+          <span id="navPersonalMode">PERSONAL</span>
+        </button>
+      </div>
+
+      <div class="header-right">
+        <nav class="work-nav" id="workNav" aria-label="Section Navigation">
+          <a href="#works" id="navWorks">Works</a>
+          <a href="#career" id="navCareer">Career</a>
+          <a href="#profile" id="navProfile">Self PR &amp; Skills</a>
+          <a href="#contact" id="navContact">Contact</a>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn is-active" data-lang="jp">JP</button>
+          <span class="lang-sep">·</span>
+          <button type="button" class="lang-btn" data-lang="zh">中</button>
+          <span class="lang-sep">·</span>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-controls="mobileMenuDialog" aria-expanded="false" aria-label="メニューを開く">
+          <span class="mobile-menu-icon" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- =========================================================== -->
+    <!-- WORK MODE: Ultra-Minimalist Japanese Editorial (Ma / 間)     -->
+    <!-- =========================================================== -->
+    <div id="workView" class="work-view">
+
+      <!-- 1. Opening Statement: Pure Whitespace + Single Centered Line -->
+      <section class="section section--hero reveal">
+        <div class="container container--narrow text-center">
+          <p class="eyebrow" id="heroEyebrow">TOKYO — CREATIVE PLANNING · COPY · GENERATIVE AI</p>
+          <h1 class="statement-hero" id="heroStatement">言葉と生成AIで、ブランドを動かす。</h1>
+          <span class="hairline-dash" aria-hidden="true"></span>
+          <p class="hero-subline" id="heroSubline"></p>
+        </div>
+        <a href="#heroVisual" class="scroll-cue" id="scrollCue" aria-label="Scroll down">
+          <span id="scrollHint">SCROLL</span>
+          <span class="scroll-line"></span>
+        </a>
+      </section>
+
+      <!-- 2. Serene Centered Cover Monochrome Photograph -->
+      <section class="section section--visual reveal" id="heroVisual">
+        <div class="container container--medium">
+          <figure class="cover-frame">
+            <img src="assets/hero/cover-beach.jpg" alt="Liu Jingyang monochrome coastal portrait" class="cover-image" loading="eager" />
+            <figcaption class="cover-caption">
+              <span id="photoCaption">2026 / TOKYO — 14 YEARS ACROSS CHINA &amp; JAPAN</span>
+              <span class="mono">01</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 3. Quiet Mid-Page Pause Statement + Zero-Box Airy Key Metrics -->
+      <section class="section section--pause reveal">
+        <div class="container container--narrow text-center">
+          <h2 class="statement-mid" id="pauseStatement"></h2>
+          <p class="pause-desc" id="pauseDesc"></p>
+        </div>
+        <div class="container container--medium">
+          <div class="metrics-strip" id="metricsStrip"></div>
+        </div>
+      </section>
+
+      <!-- 4. Selected Works (5 Full Projects + Quiet Other Work) -->
+      <section class="section section--works reveal" id="works">
+        <div class="container container--narrow text-center">
+          <p class="eyebrow" id="worksEyebrow">SELECTED WORKS</p>
+          <h2 class="statement-mid" id="worksStatement"></h2>
+        </div>
+
+        <div class="container container--wide works-wrap">
+          <div class="works-toolbar">
+            <p class="works-hint" id="worksHint"></p>
+          </div>
+
+          <div class="works-list" id="worksList"></div>
+
+          <div class="other-work-block" id="otherWorkBlock">
+            <h3 class="sub-eyebrow" id="otherWorkTitle">その他の仕事</h3>
+            <div class="other-work-grid" id="otherWorkGrid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Career Journey (2026 -> 2010 Expandable Minimalist Timeline + Education) -->
+      <section class="section section--career reveal" id="career">
+        <div class="container container--narrow text-center">
+          <p class="eyebrow" id="careerEyebrow">CAREER JOURNEY</p>
+          <h2 class="statement-mid" id="careerStatement"></h2>
+          <p class="section-hint" id="careerExpandHint"></p>
+        </div>
+
+        <div class="container container--medium">
+          <div class="career-list" id="careerList"></div>
+
+          <div class="education-block" id="educationBlock">
+            <h3 class="sub-eyebrow" id="educationTitle">学歴</h3>
+            <ul class="education-list" id="educationList"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Self PR (3 Pillars) & Skills Matrix -->
+      <section class="section section--profile reveal" id="profile">
+        <div class="container container--narrow text-center">
+          <p class="eyebrow" id="prEyebrow">STRENGTHS &amp; SELF PR</p>
+          <h2 class="statement-mid" id="prStatement"></h2>
+        </div>
+
+        <div class="container container--wide">
+          <div class="pr-grid" id="prGrid"></div>
+        </div>
+
+        <div class="container container--medium skills-block">
+          <p class="eyebrow text-center" id="skillsEyebrow">SKILLS &amp; LANGUAGES</p>
+          <div class="skills-list" id="skillsList"></div>
+        </div>
+      </section>
+
+      <!-- 7. Awards & Selected Clients -->
+      <section class="section section--awards reveal" id="awards">
+        <div class="container container--narrow text-center">
+          <p class="eyebrow" id="awardsEyebrow">AWARDS &amp; CLIENTS</p>
+          <h2 class="statement-mid" id="awardsStatement"></h2>
+        </div>
+
+        <div class="container container--wide awards-layout">
+          <div class="awards-col">
+            <h3 class="sub-eyebrow" id="awardsTitle"></h3>
+            <ul class="awards-list" id="awardsList"></ul>
+          </div>
+          <div class="clients-col">
+            <h3 class="sub-eyebrow" id="clientsTitle"></h3>
+            <div class="clients-grid" id="clientsGrid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Contact (Privacy-Safe, Generous Whitespace) -->
+      <section class="section section--contact reveal" id="contact">
+        <div class="container container--narrow text-center">
+          <p class="eyebrow" id="contactEyebrow">CONTACT</p>
+          <h2 class="statement-hero statement-hero--sm" id="contactStatement"></h2>
+          <p class="contact-meta" id="contactMeta"></p>
+
+          <div class="contact-email-wrap">
+            <a href="mailto:mickeylar.29@gmail.com" class="contact-email">mickeylar.29@gmail.com</a>
+          </div>
+
+          <div class="contact-actions">
+            <button type="button" class="btn-minimal btn-minimal--solid" id="copyEmailBtn">メールアドレスをコピー</button>
+            <a href="mailto:mickeylar.29@gmail.com" class="btn-minimal" id="sendEmailLink">メールを送る</a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =========================================================== -->
+    <!-- PERSONAL MODE: True Die-Cut Japanese Zine Collage            -->
+    <!-- =========================================================== -->
+    <div id="personalView" class="personal-view is-hidden">
+      <div class="zine-canvas">
+        <div class="zine-shell" id="zineRoot"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Quiet Minimal Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span id="footerStatus"></span>
+      <span class="mono" id="footerCopyright">© 2026 LIU JINGYANG</span>
+    </div>
+  </footer>
+
+  <!-- Mobile Navigation Drawer (Native Modal Dialog) -->
+  <dialog class="mobile-drawer" id="mobileMenuDialog" closedby="any" aria-label="Navigation">
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head">
+        <span class="brand-mark">LIU JINGYANG</span>
+        <button type="button" class="mobile-drawer-close" id="mobileMenuClose" autofocus aria-label="メニューを閉じる">×</button>
+      </div>
+      <nav class="mobile-drawer-nav" aria-label="Mobile Section Navigation">
+        <a href="#works" id="mobileNavWorks">Works</a>
+        <a href="#career" id="mobileNavCareer">Career</a>
+        <a href="#profile" id="mobileNavProfile">Self PR &amp; Skills</a>
+        <a href="#contact" id="mobileNavContact">Contact</a>
+      </nav>
+    </div>
+  </dialog>
+
+  <!-- Full-Screen Editorial Case Detail Modal (Native Modal Dialog) -->
+  <dialog class="case-modal" id="caseModal" closedby="any" aria-labelledby="modalTitle">
+    <div class="case-modal-sheet" id="modalSheet">
+      <div class="modal-topbar">
+        <span class="mono modal-case-no" id="modalCaseNo">CASE 01</span>
+        <button type="button" class="modal-close" id="modalCloseBtn">閉じる ×</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-footer">
+        <button type="button" class="modal-nav-btn" id="modalPrevBtn">← Prev</button>
+        <button type="button" class="modal-nav-btn" id="modalNextBtn">Next →</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Image Lightbox (Native Modal Dialog) -->
+  <dialog class="lightbox" id="lightbox" closedby="any" aria-label="Image viewer">
+    <div class="lightbox-stage" id="lightboxStage">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close image">×</button>
+      <button type="button" class="lightbox-arrow lightbox-arrow--prev" id="lightboxPrev" aria-label="Previous image">‹</button>
+      <figure class="lightbox-figure">
+        <img id="lightboxImg" src="" alt="" />
+        <figcaption id="lightboxCaption"></figcaption>
+      </figure>
+      <button type="button" class="lightbox-arrow lightbox-arrow--next" id="lightboxNext" aria-label="Next image">›</button>
+    </div>
+  </dialog>
+
+  <!-- Minimal Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
